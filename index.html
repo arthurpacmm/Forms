@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Leitor</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Leitor</h1>
+        <p>Queremos conhecer seus hábitos e preferências de leitura!</p>
+
+        <form id="meuFormulario">
+
+            <h2>Informações pessoais</h2>
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" min="1" required>
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade">
+
+            <h2>Hábitos de leitura</h2>
+
+            <label for="frequencia">Com que frequência você lê?</label>
+            <select id="frequencia" name="frequencia">
+                <option value="">Selecione</option>
+                <option value="Todos os dias">Todos os dias</option>
+                <option value="Algumas vezes na semana">Algumas vezes na semana</option>
+                <option value="Uma vez na semana">Uma vez na semana</option>
+                <option value="Raramente">Raramente</option>
+            </select>
+
+            <label for="quantidade">Quantos livros você lê por mês?</label>
+            <input type="number" id="quantidade" name="quantidade" min="0">
+
+            <label for="tempo">Quanto tempo você costuma ler por dia?</label>
+            <select id="tempo" name="tempo">
+                <option value="">Selecione</option>
+                <option value="Menos de 30 minutos">Menos de 30 minutos</option>
+                <option value="30 minutos a 1 hora">30 minutos a 1 hora</option>
+                <option value="1 a 2 horas">1 a 2 horas</option>
+                <option value="Mais de 2 horas">Mais de 2 horas</option>
+            </select>
+
+            <label>Onde você prefere ler?</label>
+            <div class="opcoes">
+                <label><input type="radio" name="local" value="Em casa"> Em casa</label>
+                <label><input type="radio" name="local" value="Biblioteca"> Biblioteca</label>
+                <label><input type="radio" name="local" value="Ao ar livre"> Ao ar livre</label>
+                <label><input type="radio" name="local" value="Qualquer lugar"> Qualquer lugar</label>
+            </div>
+
+            <h2>Preferências literárias</h2>
+
+            <label>Quais gêneros literários você gosta?</label>
+            <div class="opcoes">
+                <label><input type="checkbox" name="generos" value="Fantasia"> Fantasia</label>
+                <label><input type="checkbox" name="generos" value="Romance"> Romance</label>
+                <label><input type="checkbox" name="generos" value="Ficção científica"> Ficção científica</label>
+                <label><input type="checkbox" name="generos" value="Mistério"> Mistério</label>
+                <label><input type="checkbox" name="generos" value="Terror"> Terror</label>
+                <label><input type="checkbox" name="generos" value="Aventura"> Aventura</label>
+                <label><input type="checkbox" name="generos" value="Drama"> Drama</label>
+                <label><input type="checkbox" name="generos" value="História"> História</label>
+            </div>
+
+            <label for="livroFavorito">Qual é seu livro favorito?</label>
+            <input type="text" id="livroFavorito" name="livroFavorito">
+
+            <label for="autor">Qual seu autor favorito?</label>
+            <input type="text" id="autor" name="autor">
+
+            <label for="formato">Qual formato você prefere?</label>
+            <select id="formato" name="formato">
+                <option value="">Selecione</option>
+                <option value="Livro físico">Livro físico</option>
+                <option value="E-book">E-book</option>
+                <option value="Audiolivro">Audiolivro</option>
+                <option value="Todos">Todos</option>
+            </select>
+
+            <label for="idioma">Em qual idioma você costuma ler?</label>
+            <select id="idioma" name="idioma">
+                <option value="">Selecione</option>
+                <option value="Português">Português</option>
+                <option value="Inglês">Inglês</option>
+                <option value="Espanhol">Espanhol</option>
+                <option value="Outros">Outros</option>
+            </select>
+
+            <h2>Experiência e opiniões</h2>
+
+            <label for="primeiroLivro">Qual foi o primeiro livro que você leu?</label>
+            <input type="text" id="primeiroLivro" name="primeiroLivro">
+
+            <label for="meta">Quantos livros pretende ler este ano?</label>
+            <input type="number" id="meta" name="meta" min="0">
+
+            <label for="indicacao">Qual livro você indicaria para alguém?</label>
+            <input type="text" id="indicacao" name="indicacao">
+
+            <label for="opiniao">Por que você gosta de ler?</label>
+            <textarea id="opiniao" name="opiniao" rows="4"></textarea>
+
+            <label for="observacoes">Alguma outra informação sobre seus hábitos de leitura?</label>
+            <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+            <button type="submit">Enviar cadastro</button>
+
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+
+</body>
+</html>
